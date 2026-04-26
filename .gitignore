@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Big embedding files (regenerable from scripts; keep repo small)
+data/embeddings.npy
+data/embeddings_mpnet.npy
+
+# Big mpnet artifacts (only present if you ran the slower model)
+data/neighbors_mpnet.json
+
+# Source text (download on demand from Project Gutenberg)
+ulysses.txt
+*.txt
+
+# Editor
+.vscode/
+.idea/
+
+# Local-only archive of older versions (preserved on disk per no-overwrite rule,
+# excluded from the public repo to keep clutter out)
+scripts/_archive/
+output/_archive/
+data/_archive/
